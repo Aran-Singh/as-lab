@@ -1,0 +1,267 @@
+/*==STYLING TEXT ==*/
+
+@import url('https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&family=Syncopate:wght@400;700&display=swap');
+
+/*== HIRONO WEBSITE SYTLING ==*/
+body{
+    font-family: "Lekton", Helvetica, monospace;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #F0F4F5;
+}
+/*== NAVIGATION BLOCK STYLING  ==*/
+nav ul{
+    list-style-type: none;
+    padding-left: 0;
+    text-align: center;
+}
+
+nav li{
+    display: inline-block; 
+    margin: 15px;
+    border: 2px;
+
+}
+
+nav a:link{
+    display: block;
+    padding: 2px 8px;
+    text-decoration:none;
+    color:#F0F4F5;
+    background: #390007;
+    border-radius: 30px;
+  
+}
+
+nav a:visited{
+
+    color:#F0F4F5;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+nav a:hover{
+    color: #0e0e0e;;
+    background: #9BA0AB;
+}
+
+
+
+#logo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50px;
+
+}
+
+#logo:hover{
+    
+    transform: scale(1.1);
+}
+
+/*== MAIN SECTION STYLING ==*/
+
+header{
+
+    height: 310px;
+    background-image: url(images/harrypotterhirono.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:bottom;
+    background-attachment: fixed;
+}
+
+h1{
+
+    font-family: "Syncopate", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 3em;
+    color:#F0F4F5;
+    text-align: center;
+    
+}
+
+span.h1highlight{
+
+    background-color:#390007;
+    padding: 2px 4px;
+    border-radius: 50%;
+}
+
+h2{
+
+    font-family: "Syncopate", sans-serif;
+    font-weight: 400;
+    font-size: 1.25em;
+    font-style: normal;
+    text-align: center;
+}
+
+#containerinformation {
+   
+    display: flex;
+    gap:5px;
+    background-color:#9BA0AB;
+    width: 1500px;
+    height: 390px;
+
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+}
+
+
+.information img {
+
+    float: left;
+    border-radius: 50%;
+    width: 200px;
+    height: auto;
+
+    margin-left: 300px;
+
+}
+    
+
+
+.information p {
+
+    width: 400px;
+    height: 200px;
+    line-height: 2;
+    margin-left: 100px;
+    color:#390007;
+
+}
+
+span.highlight{
+
+    font-weight: 700;
+    font-style: italic;
+    font-size: 1.15em;
+}
+
+
+/*== FEATURING PRODUCTS STYLING ==*/
+
+#featurecontainer {
+
+	width: 1500px;
+    height: 500px;
+	margin: auto;
+	background:#9BA0AB;
+	display: grid;
+	grid-template-rows: auto auto auto auto auto auto auto auto 100px;
+    padding: 15px;
+    gap: 50px 15px;
+
+}
+
+#products {
+
+    display: block;
+    margin: 0 auto;
+    border: 2px solid #390007;
+
+    padding-top: 5%;
+    padding-bottom: 5%;
+    padding-right: 20%;
+    padding-left: 20%;
+}
+
+.featureproduct {
+
+    width: 430px;
+    height: 390px;
+    display: inline-block; 
+    margin: 20px 20px 20px 20px;
+}
+
+.featureproduct img{
+    
+    display: block;
+    margin-left: auto;
+    margin-right: auto; 
+    border-radius: 50% 50% 0% 0%;
+}
+
+.featureproduct img:hover{
+
+    transform: scale(1.1);
+    
+}
+
+.featureproduct h2 {
+
+	margin-bottom: 10px;
+}
+
+.featureproduct p {
+	text-align: center;
+    color:#390007;
+	margin-top: auto;
+    line-height: 1.5;
+    padding: 0 12px;
+}
+
+span.highlights{
+
+    font-weight: 700;
+    font-style: bold;
+    font-size: 1.15em;
+}
+
+/*=== FORM SECTION STYLING ===*/
+
+
+form {
+
+    border: 5px solid #390007;
+    background: #9BA0AB;
+    justify-content: space-between;
+    text-align: center;
+
+}
+
+label {
+    padding: 10px;
+}
+
+input[type="submit"] {
+
+    font-family: "Lekton", Helvetica, monospace;
+    font-weight: 400;
+    font-style: normal;
+    padding: 10px;
+    background-color:#390007;
+    color:#F0F4F5;
+    border-radius: 50px;
+}
+
+input[type="submit"]:hover {
+    background-color: #F0F4F5;
+    color: #390007;
+}
+
+/*== FOOTER SECTION STYLING ==*/
+
+footer{
+
+    display: flex;
+    align-items: left;
+    gap: 20px;
+    padding-top: 5px;
+    padding-bottom: 10px;
+    background-color:#F0F4F5;
+    color:#390007;
+    
+}
+
+
+
